@@ -18,7 +18,13 @@ class ProgramFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'title' => fake()->sentence(),
+            'description' => fake()->paragraph(),
+            'channel' => fake()->randomElement(['BBC','Sky','Prime','Disney']),
+            'category' => fake()->randomElement(['Drama','Documentary','Film','Comedy']),
+            'is_watched' => fake()->boolean(),
         ];
     }
 }
+
+    
