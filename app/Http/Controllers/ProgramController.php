@@ -13,7 +13,8 @@ class ProgramController extends Controller
      */
     public function index()
     {
-        //
+        $programs = Program::all();
+        return view('components.index', compact('programs'));
     }
 
     /**

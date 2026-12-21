@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Watched;
 use Database\Factories\ProgramFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -20,6 +21,6 @@ class Program extends Model
     ];
 
     protected $casts = [
-        'is_watched' => 'boolean',
+        'watched' => Watched::class,
     ];
 }

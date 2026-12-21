@@ -17,7 +17,7 @@ return new class extends Migration
             $table->text('description')->nullable();
             $table->string('channel')->nullable();
             $table->string('category')->nullable();
-            $table->boolean('is_watched')->default(false);
+            $table->string('is_watched')->default('not watched');
             $table->timestamps();
         });
     }
